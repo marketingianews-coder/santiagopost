@@ -490,6 +490,19 @@ export const articles: Article[] = [
     tags: ['inflacion', 'tpm', 'politica monetaria'],
     image: '/images/articles/inflacion-tpm-2026.jpg',
   },
+  {
+    id: '44',
+    slug: 'ipom-diciembre-proyecciones',
+    title: 'IPoM de diciembre: las proyecciones del Banco Central bajo la lupa',
+    excerpt: 'El Informe de Política Monetaria entrega el escenario del Banco Central para la economía chilena. Qué supuestos sostienen el repunte proyectado y qué riesgos lo amenazan.',
+    category: 'economia',
+    type: 'analisis',
+    author: 'Redacción Santiago Post',
+    date: '2026-12-03',
+    readTime: '2 min',
+    tags: ['ipom', 'banco central', 'proyecciones economicas'],
+    image: '/images/articles/ipom-diciembre-proyecciones.jpg',
+  },
 ]
 
 export const publishedArticles = () => articles.filter((a) => !a.draft)
