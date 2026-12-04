@@ -399,6 +399,19 @@ export const articles: Article[] = [
     readTime: '3 min',
     tags: ['banco central', 'tpm', 'tasa de interes', 'pib', 'inflacion'],
   },
+  {
+    id: '37',
+    slug: 'ano-sin-crecimiento',
+    title: 'Anatomía de un año sin crecimiento: cómo llegó Chile hasta aquí',
+    excerpt: '2026 cierra como un año prácticamente sin crecimiento. Un repaso de los factores internos y externos que explican el estancamiento de la economía chilena.',
+    category: 'economia',
+    type: 'reportaje',
+    author: 'Redacción Santiago Post',
+    date: '2026-12-03',
+    readTime: '2 min',
+    tags: ['crecimiento economico', 'chile 2026', 'analisis economico'],
+    image: '/images/articles/ano-sin-crecimiento.jpg',
+  },
 ]
 
 export const publishedArticles = () => articles.filter((a) => !a.draft)
