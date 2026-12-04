@@ -1,0 +1,24 @@
+name: Deploy a Vercel (producción)
+on:
+  push:
+    branches: [main]
+  workflow_dispatch: {}
+concurrency:
+  group: deploy-prod
+  cancel-in-progress: true
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    env:
+      VERCEL_ORG_ID: team_93d86FSBU1o1bAYB2Bftb5wh
+      VERCEL_PROJECT_ID: prj_FYDruEevSYjaCMACW2XNjOFI5oZZ
+      VERCEL_TOKEN: ${{ secrets.VERCEL_TOKEN }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Instalar Vercel CLI
+        run: npm i -g vercel@latest
+      - name: Deploy a producción (build en Vercel)
+        run: vercel deploy --prod --yes --token=$VERCEL_TOKEN
