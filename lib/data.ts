@@ -464,6 +464,19 @@ export const articles: Article[] = [
     tags: ['desempleo', 'politica social', 'debate economico'],
     image: '/images/articles/ife-cesantes-propuesta.jpg',
   },
+  {
+    id: '42',
+    slug: 'imacec-octubre-cuarta-caida',
+    title: 'Imacec de octubre cae 1,7%: la cuarta contracción seguida',
+    excerpt: 'La actividad económica volvió a retroceder en octubre, su cuarta caída consecutiva. Qué sectores arrastran el resultado y qué anticipa para los próximos meses.',
+    category: 'economia',
+    type: 'noticia',
+    author: 'Redacción Santiago Post',
+    date: '2026-12-03',
+    readTime: '2 min',
+    tags: ['imacec', 'actividad economica', 'banco central'],
+    image: '/images/articles/imacec-octubre-cuarta-caida.jpg',
+  },
 ]
 
 export const publishedArticles = () => articles.filter((a) => !a.draft)
