@@ -477,6 +477,19 @@ export const articles: Article[] = [
     tags: ['imacec', 'actividad economica', 'banco central'],
     image: '/images/articles/imacec-octubre-cuarta-caida.jpg',
   },
+  {
+    id: '43',
+    slug: 'inflacion-tpm-2026',
+    title: 'Inflación de 4,5% en 2026: el dilema de la tasa de interés',
+    excerpt: 'Con la inflación acumulada en torno a 4,5%, el Banco Central enfrenta un dilema entre bajar la tasa para reactivar o mantenerla para anclar los precios. Qué está en juego.',
+    category: 'economia',
+    type: 'analisis',
+    author: 'Redacción Santiago Post',
+    date: '2026-12-03',
+    readTime: '2 min',
+    tags: ['inflacion', 'tpm', 'politica monetaria'],
+    image: '/images/articles/inflacion-tpm-2026.jpg',
+  },
 ]
 
 export const publishedArticles = () => articles.filter((a) => !a.draft)
