@@ -438,6 +438,19 @@ export const articles: Article[] = [
     tags: ['sectores economicos', 'comercio', 'industria'],
     image: '/images/articles/deterioro-comercio-industria.jpg',
   },
+  {
+    id: '40',
+    slug: 'endeudamiento-consumo',
+    title: 'Por qué el endeudamiento de los hogares no reactiva el consumo',
+    excerpt: 'Más crédito no siempre significa más consumo. Cuando los hogares se endeudan para sostener gastos y no para gastar más, el efecto sobre la economía es el contrario.',
+    category: 'economia',
+    type: 'analisis',
+    author: 'Redacción Santiago Post',
+    date: '2026-12-03',
+    readTime: '2 min',
+    tags: ['consumo', 'deuda', 'demanda interna'],
+    image: '/images/articles/endeudamiento-consumo.jpg',
+  },
 ]
 
 export const publishedArticles = () => articles.filter((a) => !a.draft)
