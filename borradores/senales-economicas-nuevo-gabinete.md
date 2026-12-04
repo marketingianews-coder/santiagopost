@@ -6,6 +6,7 @@ category: politica
 type: analisis
 date: 2026-12-03
 tags: [politica economica, gabinete, agenda economica]
+image: '/images/articles/senales-economicas-nuevo-gabinete.jpg'
 ---
 
 Todo cambio en el equipo económico abre un período de lectura de señales. Analistas, inversionistas y empresas buscan pistas sobre el rumbo que tomará la política económica, especialmente en un contexto de actividad en retroceso y espacio fiscal estrecho. Más que adelantar juicios, conviene identificar qué definiciones concretas marcarán la agenda y permitirán evaluar la gestión con datos, no con expectativas.
