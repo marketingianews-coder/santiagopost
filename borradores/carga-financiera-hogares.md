@@ -6,6 +6,7 @@ category: finanzas
 type: analisis
 date: 2026-12-03
 tags: [deuda hogares, carga financiera, sistema financiero]
+image: '/images/articles/carga-financiera-hogares.jpg'
 ---
 
 Un dato pasó relativamente desapercibido entre los titulares económicos, pero dibuja bien el momento de las familias chilenas: la participación de los hogares con alta carga financiera dentro de la deuda bancaria aumentó de 27% a 30% entre diciembre de 2025 y junio de 2026. Dicho simple, una porción creciente de la deuda está en manos de hogares que destinan una parte alta de sus ingresos a pagarla.
