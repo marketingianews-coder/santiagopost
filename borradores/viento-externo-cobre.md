@@ -6,6 +6,7 @@ category: economia
 type: analisis
 date: 2026-12-03
 tags: [cobre, sector externo, exportaciones]
+image: '/images/articles/viento-externo-cobre.jpg'
 ---
 
 En un año económico difícil, hay un frente que jugó a favor: el externo. Precios de exportación favorables y condiciones financieras internacionales más benignas entregaron a Chile un respiro que, en otras circunstancias, habría empujado con más fuerza la actividad. El punto es que ese viento a favor no alcanzó para compensar la debilidad interna, y ahí está el nudo del año.
