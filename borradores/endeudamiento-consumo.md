@@ -6,6 +6,7 @@ category: economia
 type: analisis
 date: 2026-12-03
 tags: [consumo, deuda, demanda interna]
+image: '/images/articles/endeudamiento-consumo.jpg'
 ---
 
 Existe una idea intuitiva pero equivocada: que si los hogares acceden a más crédito, el consumo repunta y la economía se reactiva. La realidad de 2026 muestra lo contrario. Cuando una parte creciente de la deuda recae en hogares que ya destinan mucho de su ingreso a pagar cuotas, el crédito deja de impulsar el gasto y pasa a frenarlo. Conviene entender por qué.
