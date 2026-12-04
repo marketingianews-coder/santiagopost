@@ -451,6 +451,19 @@ export const articles: Article[] = [
     tags: ['consumo', 'deuda', 'demanda interna'],
     image: '/images/articles/endeudamiento-consumo.jpg',
   },
+  {
+    id: '41',
+    slug: 'ife-cesantes-propuesta',
+    title: 'Propuesta de IFE para cesantes: qué plantea y qué debate abre',
+    excerpt: 'Una propuesta busca crear un aporte para personas cesantes de hasta 250 mil pesos mensuales. En qué consiste la idea, cómo se financiaría y qué objeciones enfrenta.',
+    category: 'trabajo-y-pensiones',
+    type: 'noticia',
+    author: 'Redacción Santiago Post',
+    date: '2026-12-03',
+    readTime: '2 min',
+    tags: ['desempleo', 'politica social', 'debate economico'],
+    image: '/images/articles/ife-cesantes-propuesta.jpg',
+  },
 ]
 
 export const publishedArticles = () => articles.filter((a) => !a.draft)
