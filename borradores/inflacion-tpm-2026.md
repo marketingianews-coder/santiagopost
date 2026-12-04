@@ -6,6 +6,7 @@ category: economia
 type: analisis
 date: 2026-12-03
 tags: [inflacion, tpm, politica monetaria]
+image: '/images/articles/inflacion-tpm-2026.jpg'
 ---
 
 La inflación acumulada en torno a 4,5% durante 2026 deja al Banco Central frente a una decisión incómoda. Con la actividad económica en retroceso, crecen las voces que piden bajar la tasa de interés para reactivar; con los precios aún sobre la meta, otras advierten que recortar antes de tiempo puede desanclar la inflación. El equilibrio entre ambos riesgos define la política monetaria de los próximos meses.
