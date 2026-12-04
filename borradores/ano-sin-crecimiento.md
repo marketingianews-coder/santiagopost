@@ -6,6 +6,7 @@ category: economia
 type: reportaje
 date: 2026-12-03
 tags: [crecimiento economico, chile 2026, analisis economico]
+image: '/images/articles/ano-sin-crecimiento.jpg'
 ---
 
 Los números de cierre de 2026 apuntan a un año prácticamente sin crecimiento, con una leve contracción como escenario probable tras varios meses de Imacec en terreno negativo. No fue el resultado de un solo golpe, sino la acumulación de factores que se fueron sumando. Entender cómo se llegó hasta aquí es el primer paso para discutir cómo salir.
