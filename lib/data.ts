@@ -425,6 +425,19 @@ export const articles: Article[] = [
     tags: ['deuda hogares', 'carga financiera', 'sistema financiero'],
     image: '/images/articles/carga-financiera-hogares.jpg',
   },
+  {
+    id: '39',
+    slug: 'deterioro-comercio-industria',
+    title: 'Minería, comercio e industria: el mapa del deterioro económico',
+    excerpt: 'El enfriamiento de la economía chilena dejó de concentrarse en la minería y alcanzó al comercio, la industria y los servicios. Dónde pega más fuerte y por qué.',
+    category: 'economia',
+    type: 'reportaje',
+    author: 'Redacción Santiago Post',
+    date: '2026-12-03',
+    readTime: '2 min',
+    tags: ['sectores economicos', 'comercio', 'industria'],
+    image: '/images/articles/deterioro-comercio-industria.jpg',
+  },
 ]
 
 export const publishedArticles = () => articles.filter((a) => !a.draft)
