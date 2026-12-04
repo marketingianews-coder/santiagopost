@@ -6,6 +6,7 @@ category: economia
 type: reportaje
 date: 2026-12-03
 tags: [sectores economicos, comercio, industria]
+image: '/images/articles/deterioro-comercio-industria.jpg'
 ---
 
 Cuando una economía se enfría, no lo hace de forma pareja. En 2026, el retroceso de la actividad chilena siguió una trayectoria preocupante: partió golpeando con fuerza a la minería y terminó alcanzando al comercio, la industria y los servicios. Ese ensanchamiento del deterioro es lo que diferencia un bache puntual de un estancamiento que cuesta revertir.
