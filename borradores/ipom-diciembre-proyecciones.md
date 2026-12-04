@@ -6,6 +6,7 @@ category: economia
 type: analisis
 date: 2026-12-03
 tags: [ipom, banco central, proyecciones economicas]
+image: '/images/articles/ipom-diciembre-proyecciones.jpg'
 ---
 
 El Informe de Política Monetaria (IPoM) de diciembre es uno de los documentos más esperados del calendario económico: en él, el Banco Central ordena su diagnóstico y proyecta crecimiento, inflación e inversión para el período siguiente. En un año marcado por contracciones sucesivas, el mensaje de este IPoM se lee con especial atención y conviene hacerlo sin caricaturas.
