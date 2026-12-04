@@ -10,7 +10,6 @@ updated: '2026-12-02'
 draft: true
 keyword_principal: ''
 fuentes: []
-image: ''
 image: '/images/articles/mejores-sitios-web-de-noticias-y-tips-de-emprendimiento.jpg'
 ---
 
