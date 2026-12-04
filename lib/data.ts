@@ -503,6 +503,19 @@ export const articles: Article[] = [
     tags: ['ipom', 'banco central', 'proyecciones economicas'],
     image: '/images/articles/ipom-diciembre-proyecciones.jpg',
   },
+  {
+    id: '45',
+    slug: 'senales-economicas-nuevo-gabinete',
+    title: 'Las señales económicas que el mercado observa del nuevo gabinete',
+    excerpt: 'El equipo económico enfrenta un escenario de baja actividad y presión fiscal. Qué definiciones esperan los analistas y qué desafíos marcarán su gestión, sin anticipar juicios.',
+    category: 'politica',
+    type: 'analisis',
+    author: 'Redacción Santiago Post',
+    date: '2026-12-03',
+    readTime: '2 min',
+    tags: ['politica economica', 'gabinete', 'agenda economica'],
+    image: '/images/articles/senales-economicas-nuevo-gabinete.jpg',
+  },
 ]
 
 export const publishedArticles = () => articles.filter((a) => !a.draft)
