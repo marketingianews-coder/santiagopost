@@ -6,6 +6,7 @@ category: economia
 type: noticia
 date: 2026-12-03
 tags: [imacec, actividad economica, banco central]
+image: '/images/articles/imacec-octubre-cuarta-caida.jpg'
 ---
 
 La economía chilena volvió a retroceder. El Imacec de octubre registró una caída de 1,7% respecto del mismo mes del año anterior, según el Banco Central, en lo que constituye la cuarta contracción mensual consecutiva. El dato confirma un patrón que dejó de ser un tropiezo aislado para instalarse como tendencia, y pone presión sobre las proyecciones de cierre de año.
