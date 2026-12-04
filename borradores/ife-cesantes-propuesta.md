@@ -6,6 +6,7 @@ category: trabajo-y-pensiones
 type: noticia
 date: 2026-12-03
 tags: [desempleo, politica social, debate economico]
+image: '/images/articles/ife-cesantes-propuesta.jpg'
 ---
 
 En medio de un mercado laboral debilitado por meses de baja actividad, una propuesta parlamentaria volvió a poner sobre la mesa la idea de un apoyo directo a quienes están sin trabajo: un aporte para personas cesantes de hasta 250 mil pesos mensuales. La iniciativa, impulsada desde el oficialismo, reabre un debate de fondo sobre cómo acompañar a los desempleados sin comprometer las cuentas fiscales.
