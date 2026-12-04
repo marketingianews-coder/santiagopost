@@ -516,6 +516,19 @@ export const articles: Article[] = [
     tags: ['politica economica', 'gabinete', 'agenda economica'],
     image: '/images/articles/senales-economicas-nuevo-gabinete.jpg',
   },
+  {
+    id: '46',
+    slug: 'viento-externo-cobre',
+    title: 'El viento externo a favor: cobre y condiciones que ayudan',
+    excerpt: 'El escenario internacional ofrece un respiro a la economía chilena vía precios de exportación y condiciones financieras. Por qué ese impulso externo no basta por sí solo.',
+    category: 'economia',
+    type: 'analisis',
+    author: 'Redacción Santiago Post',
+    date: '2026-12-03',
+    readTime: '2 min',
+    tags: ['cobre', 'sector externo', 'exportaciones'],
+    image: '/images/articles/viento-externo-cobre.jpg',
+  },
 ]
 
 export const publishedArticles = () => articles.filter((a) => !a.draft)
