@@ -412,6 +412,19 @@ export const articles: Article[] = [
     tags: ['crecimiento economico', 'chile 2026', 'analisis economico'],
     image: '/images/articles/ano-sin-crecimiento.jpg',
   },
+  {
+    id: '38',
+    slug: 'carga-financiera-hogares',
+    title: 'La carga financiera de los hogares sube de 27% a 30%',
+    excerpt: 'La proporción de hogares con alta carga financiera en la deuda bancaria aumentó entre fines de 2025 y mediados de 2026. Qué revela sobre la salud financiera de las familias.',
+    category: 'finanzas',
+    type: 'analisis',
+    author: 'Redacción Santiago Post',
+    date: '2026-12-03',
+    readTime: '2 min',
+    tags: ['deuda hogares', 'carga financiera', 'sistema financiero'],
+    image: '/images/articles/carga-financiera-hogares.jpg',
+  },
 ]
 
 export const publishedArticles = () => articles.filter((a) => !a.draft)
