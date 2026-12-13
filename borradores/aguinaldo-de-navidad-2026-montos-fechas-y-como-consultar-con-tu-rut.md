@@ -10,7 +10,7 @@ updated: '2026-12-13'
 draft: true
 keyword_principal: 'aguinaldo de navidad 2026'
 fuentes: []
-image: ''
+image: '/images/articles/aguinaldo-de-navidad-2026-montos-fechas-y-como-consultar-con-tu-rut.jpg'
 ---
 
 # Aguinaldo de Navidad 2026: montos, fechas y cómo consultar con tu RUT
