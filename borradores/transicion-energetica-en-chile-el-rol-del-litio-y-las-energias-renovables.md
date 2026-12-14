@@ -10,7 +10,7 @@ updated: '2026-12-13'
 draft: true
 keyword_principal: 'energías renovables chile'
 fuentes: []
-image: ''
+image: '/images/articles/transicion-energetica-en-chile-el-rol-del-litio-y-las-energias-renovables.jpg'
 ---
 
 # Transición energética en Chile: el rol del litio y las energías renovables
