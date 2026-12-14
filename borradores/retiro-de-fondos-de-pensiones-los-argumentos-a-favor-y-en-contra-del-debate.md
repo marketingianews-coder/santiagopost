@@ -10,7 +10,7 @@ updated: '2026-12-13'
 draft: true
 keyword_principal: 'retiro de fondos de pensiones'
 fuentes: []
-image: ''
+image: '/images/articles/retiro-de-fondos-de-pensiones-los-argumentos-a-favor-y-en-contra-del-debate.jpg'
 ---
 
 # Retiro de fondos de pensiones: los argumentos a favor y en contra del debate
