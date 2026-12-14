@@ -10,7 +10,7 @@ updated: '2026-12-13'
 draft: true
 keyword_principal: 'gobierno digital chile'
 fuentes: []
-image: ''
+image: '/images/articles/transformacion-digital-del-estado-como-avanza-la-modernizacion-en-chile.jpg'
 ---
 
 # Transformación digital del Estado: cómo avanza la modernización en Chile
