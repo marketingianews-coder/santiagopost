@@ -10,7 +10,7 @@ updated: '2026-12-13'
 draft: true
 keyword_principal: 'inversión privada chile'
 fuentes: []
-image: ''
+image: '/images/articles/clima-de-negocios-en-chile-que-frena-y-que-impulsa-la-inversion-privada.jpg'
 ---
 
 # Clima de negocios en Chile: qué frena y qué impulsa la inversión privada
