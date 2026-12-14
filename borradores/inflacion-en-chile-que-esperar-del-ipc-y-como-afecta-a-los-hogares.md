@@ -10,7 +10,7 @@ updated: '2026-12-13'
 draft: true
 keyword_principal: 'inflación en chile'
 fuentes: []
-image: ''
+image: '/images/articles/inflacion-en-chile-que-esperar-del-ipc-y-como-afecta-a-los-hogares.jpg'
 ---
 
 # Inflación en Chile: qué esperar del IPC y cómo afecta a los hogares
