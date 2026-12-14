@@ -10,7 +10,7 @@ updated: '2026-12-13'
 draft: true
 keyword_principal: 'cesantía en chile'
 fuentes: []
-image: ''
+image: '/images/articles/cesantia-en-chile-como-leer-las-cifras-de-desempleo-y-que-viene-para-el-empleo.jpg'
 ---
 
 # Cesantía en Chile: cómo leer las cifras de desempleo y qué viene para el empleo
