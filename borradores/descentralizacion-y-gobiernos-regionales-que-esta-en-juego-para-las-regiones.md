@@ -10,7 +10,7 @@ updated: '2026-12-13'
 draft: true
 keyword_principal: 'gobiernos regionales chile'
 fuentes: []
-image: ''
+image: '/images/articles/descentralizacion-y-gobiernos-regionales-que-esta-en-juego-para-las-regiones.jpg'
 ---
 
 # Descentralización y gobiernos regionales: qué está en juego para las regiones
