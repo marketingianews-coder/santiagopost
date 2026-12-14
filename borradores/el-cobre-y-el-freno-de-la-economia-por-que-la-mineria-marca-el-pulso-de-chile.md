@@ -10,7 +10,7 @@ updated: '2026-12-13'
 draft: true
 keyword_principal: 'minería del cobre en chile'
 fuentes: []
-image: ''
+image: '/images/articles/el-cobre-y-el-freno-de-la-economia-por-que-la-mineria-marca-el-pulso-de-chile.jpg'
 ---
 
 # El cobre y el freno de la economía: por qué la minería marca el pulso de Chile
