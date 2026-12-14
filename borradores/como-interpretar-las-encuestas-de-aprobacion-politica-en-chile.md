@@ -10,7 +10,7 @@ updated: '2026-12-13'
 draft: true
 keyword_principal: 'encuestas de aprobación chile'
 fuentes: []
-image: ''
+image: '/images/articles/como-interpretar-las-encuestas-de-aprobacion-politica-en-chile.jpg'
 ---
 
 # Cómo interpretar las encuestas de aprobación política en Chile
