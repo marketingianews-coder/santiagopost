@@ -10,7 +10,7 @@ updated: '2026-12-13'
 draft: true
 keyword_principal: 'crédito hipotecario chile'
 fuentes: []
-image: ''
+image: '/images/articles/dividendo-hipotecario-y-tasas-por-que-comprar-vivienda-sigue-dificil-en-chile.jpg'
 ---
 
 # Dividendo hipotecario y tasas: por qué comprar vivienda sigue difícil en Chile
