@@ -10,7 +10,7 @@ updated: '2026-12-13'
 draft: true
 keyword_principal: 'uf utm ipc chile'
 fuentes: []
-image: ''
+image: '/images/articles/uf-utm-e-ipc-la-guia-para-entender-los-indicadores-que-mueven-tu-bolsillo.jpg'
 ---
 
 # UF, UTM e IPC: la guía para entender los indicadores que mueven tu bolsillo
