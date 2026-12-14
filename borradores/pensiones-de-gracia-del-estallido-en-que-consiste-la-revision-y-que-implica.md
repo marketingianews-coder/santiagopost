@@ -10,7 +10,7 @@ updated: '2026-12-13'
 draft: true
 keyword_principal: 'pensiones de gracia'
 fuentes: []
-image: ''
+image: '/images/articles/pensiones-de-gracia-del-estallido-en-que-consiste-la-revision-y-que-implica.jpg'
 ---
 
 # Pensiones de gracia del estallido: en qué consiste la revisión y qué implica
