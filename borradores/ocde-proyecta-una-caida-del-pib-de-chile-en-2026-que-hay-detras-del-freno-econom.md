@@ -10,7 +10,7 @@ updated: '2026-12-13'
 draft: true
 keyword_principal: 'pib chile 2026'
 fuentes: []
-image: ''
+image: '/images/articles/ocde-proyecta-una-caida-del-pib-de-chile-en-2026-que-hay-detras-del-freno-econom.jpg'
 ---
 
 # OCDE proyecta una caída del PIB de Chile en 2026: qué hay detrás del freno económico
