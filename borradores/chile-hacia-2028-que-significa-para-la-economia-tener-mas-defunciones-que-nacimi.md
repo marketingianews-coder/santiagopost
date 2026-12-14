@@ -10,7 +10,7 @@ updated: '2026-12-13'
 draft: true
 keyword_principal: 'demografía y economía chile'
 fuentes: []
-image: ''
+image: '/images/articles/chile-hacia-2028-que-significa-para-la-economia-tener-mas-defunciones-que-nacimi.jpg'
 ---
 
 # Chile hacia 2028: qué significa para la economía tener más defunciones que nacimientos
