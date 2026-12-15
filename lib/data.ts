@@ -568,6 +568,19 @@ export const articles: Article[] = [
     tags: [],
     image: '/images/articles/chile-hacia-2028-que-significa-para-la-economia-tener-mas-defunciones-que-nacimi.jpg',
   },
+  {
+    id: '50',
+    slug: 'dividendo-hipotecario-y-tasas-por-que-comprar-vivienda-sigue-dificil-en-chile',
+    title: 'Dividendo hipotecario y tasas: por qué comprar vivienda sigue difícil en Chile',
+    excerpt: 'Por qué el crédito hipotecario en Chile se mantiene caro: tasas, dividendo, pie y UF. Claves para entender la dificultad de comprar vivienda hoy.',
+    category: 'vivienda-y-construccion',
+    type: 'analisis',
+    author: 'Redacción Santiago Post',
+    date: '2026-12-13',
+    readTime: '4 min',
+    tags: [],
+    image: '/images/articles/dividendo-hipotecario-y-tasas-por-que-comprar-vivienda-sigue-dificil-en-chile.jpg',
+  },
 ]
 
 export const publishedArticles = () => articles.filter((a) => !a.draft)
