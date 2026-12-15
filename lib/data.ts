@@ -555,6 +555,19 @@ export const articles: Article[] = [
     tags: [],
     image: '/images/articles/cesantia-en-chile-como-leer-las-cifras-de-desempleo-y-que-viene-para-el-empleo.jpg',
   },
+  {
+    id: '49',
+    slug: 'chile-hacia-2028-que-significa-para-la-economia-tener-mas-defunciones-que-nacimi',
+    title: 'Chile hacia 2028: qué significa para la economía tener más defunciones que nacimientos',
+    excerpt: 'Chile enfrenta un cruce demográfico histórico: más muertes que nacimientos. Te explicamos qué significa esto para la economía, el empleo y las finanzas públicas',
+    category: 'economia',
+    type: 'analisis',
+    author: 'Redacción Santiago Post',
+    date: '2026-12-13',
+    readTime: '5 min',
+    tags: [],
+    image: '/images/articles/chile-hacia-2028-que-significa-para-la-economia-tener-mas-defunciones-que-nacimi.jpg',
+  },
 ]
 
 export const publishedArticles = () => articles.filter((a) => !a.draft)
