@@ -542,6 +542,19 @@ export const articles: Article[] = [
     tags: [],
     image: '/images/articles/aguinaldo-de-navidad-2026-montos-fechas-y-como-consultar-con-tu-rut.jpg',
   },
+  {
+    id: '48',
+    slug: 'cesantia-en-chile-como-leer-las-cifras-de-desempleo-y-que-viene-para-el-empleo',
+    title: 'Cesantía en Chile: cómo leer las cifras de desempleo y qué viene para el empleo',
+    excerpt: 'Cesantía en Chile: qué miden realmente las cifras de desempleo, por qué suben o bajan y qué factores moldearán el mercado laboral en los próximos meses.',
+    category: 'trabajo-y-pensiones',
+    type: 'analisis',
+    author: 'Redacción Santiago Post',
+    date: '2026-12-13',
+    readTime: '5 min',
+    tags: [],
+    image: '/images/articles/cesantia-en-chile-como-leer-las-cifras-de-desempleo-y-que-viene-para-el-empleo.jpg',
+  },
 ]
 
 export const publishedArticles = () => articles.filter((a) => !a.draft)
