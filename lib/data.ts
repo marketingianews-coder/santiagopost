@@ -529,6 +529,19 @@ export const articles: Article[] = [
     tags: ['cobre', 'sector externo', 'exportaciones'],
     image: '/images/articles/viento-externo-cobre.jpg',
   },
+  {
+    id: '47',
+    slug: 'aguinaldo-de-navidad-2026-montos-fechas-y-como-consultar-con-tu-rut',
+    title: 'Aguinaldo de Navidad 2026: montos, fechas y cómo consultar con tu RUT',
+    excerpt: 'Todo lo que necesitas saber sobre el aguinaldo de Navidad 2026: quiénes tienen derecho, cuánto se paga y cómo revisar tu situación con el RUT.',
+    category: 'finanzas',
+    type: 'guia',
+    author: 'Redacción Santiago Post',
+    date: '2026-12-13',
+    readTime: '5 min',
+    tags: [],
+    image: '/images/articles/aguinaldo-de-navidad-2026-montos-fechas-y-como-consultar-con-tu-rut.jpg',
+  },
 ]
 
 export const publishedArticles = () => articles.filter((a) => !a.draft)
