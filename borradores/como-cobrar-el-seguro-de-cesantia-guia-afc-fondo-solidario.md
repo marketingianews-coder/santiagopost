@@ -9,7 +9,7 @@ date: '2026-12-16'
 updated: '2026-12-16'
 draft: true
 keyword_principal: 'cómo cobrar el seguro de cesantía'
-image: ''
+image: '/images/articles/como-cobrar-el-seguro-de-cesantia-guia-afc-fondo-solidario.jpg'
 ---
 
 # Seguro de cesantía: cómo cobrarlo paso a paso, de la cuenta individual al Fondo Solidario
