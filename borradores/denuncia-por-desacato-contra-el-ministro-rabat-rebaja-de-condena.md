@@ -9,7 +9,7 @@ date: '2026-12-16'
 updated: '2026-12-16'
 draft: true
 keyword_principal: 'denuncia desacato ministro Rabat'
-image: ''
+image: '/images/articles/denuncia-por-desacato-contra-el-ministro-rabat-rebaja-de-condena.jpg'
 ---
 
 # Denuncian por desacato al ministro de Justicia Rabat por la demora en resolver una rebaja de condena
