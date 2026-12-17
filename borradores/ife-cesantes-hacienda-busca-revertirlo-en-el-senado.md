@@ -9,7 +9,7 @@ date: '2026-12-16'
 updated: '2026-12-16'
 draft: true
 keyword_principal: 'ife para cesantes senado'
-image: ''
+image: '/images/articles/ife-cesantes-hacienda-busca-revertirlo-en-el-senado.jpg'
 ---
 
 # IFE para cesantes: Hacienda busca revertir en el Senado el bono aprobado por la Cámara
