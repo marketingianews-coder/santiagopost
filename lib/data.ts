@@ -581,6 +581,19 @@ export const articles: Article[] = [
     tags: [],
     image: '/images/articles/dividendo-hipotecario-y-tasas-por-que-comprar-vivienda-sigue-dificil-en-chile.jpg',
   },
+  {
+    id: '51',
+    slug: 'las-condes-racionamiento-de-agua-posibilidad-real-mapocho',
+    title: 'Las Condes: la alcaldesa advierte que un racionamiento de agua es una posibilidad real por la crisis del Mapocho',
+    excerpt: 'La alcaldesa de Las Condes, Catalina San Martín, afirmó que la posibilidad de un racionamiento de agua potable es real por la contaminación del río Mapocho que paralizó plantas de Aguas Andinas. Qué dijo, el contexto y qué viene.',
+    category: 'regiones',
+    type: 'noticia',
+    author: 'Redacción Santiago Post',
+    date: '2026-12-16',
+    readTime: '4 min',
+    tags: ['lascondes', 'aguapotable', 'ríomapocho', 'aguasandinas', 'santiago'],
+    image: '/images/articles/las-condes-racionamiento-de-agua-posibilidad-real-mapocho.jpg',
+  },
 ]
 
 export const publishedArticles = () => articles.filter((a) => !a.draft)
