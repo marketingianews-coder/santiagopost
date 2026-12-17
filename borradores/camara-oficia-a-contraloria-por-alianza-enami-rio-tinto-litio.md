@@ -9,7 +9,7 @@ date: '2026-12-16'
 updated: '2026-12-16'
 draft: true
 keyword_principal: 'Enami Rio Tinto Contraloría litio'
-image: ''
+image: '/images/articles/camara-oficia-a-contraloria-por-alianza-enami-rio-tinto-litio.jpg'
 ---
 
 # La Cámara pide a Contraloría fiscalizar la alianza de Enami con Rio Tinto por el litio de Salares Altoandinos
