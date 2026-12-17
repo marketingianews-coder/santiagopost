@@ -9,7 +9,7 @@ date: '2026-12-16'
 updated: '2026-12-16'
 draft: true
 keyword_principal: 'racionamiento agua Las Condes'
-image: ''
+image: '/images/articles/las-condes-racionamiento-de-agua-posibilidad-real-mapocho.jpg'
 ---
 
 # Las Condes: la alcaldesa advierte que un racionamiento de agua es una posibilidad real por la crisis del Mapocho
