@@ -607,6 +607,19 @@ export const articles: Article[] = [
     tags: ['fernandorabat', 'ministeriodejusticia', 'desacato', 'rebajadecondena', 'poderjudicial'],
     image: '/images/articles/denuncia-por-desacato-contra-el-ministro-rabat-rebaja-de-condena.jpg',
   },
+  {
+    id: '53',
+    slug: 'como-interpretar-las-encuestas-de-aprobacion-politica-en-chile',
+    title: 'Cómo interpretar las encuestas de aprobación política en Chile',
+    excerpt: 'Encuestas de aprobación en Chile: qué miden realmente, cómo se elaboran y por qué no siempre reflejan lo que parece. Guía para leer cifras con ojo crítico.',
+    category: 'politica',
+    type: 'analisis',
+    author: 'Redacción Santiago Post',
+    date: '2026-12-13',
+    readTime: '5 min',
+    tags: [],
+    image: '/images/articles/como-interpretar-las-encuestas-de-aprobacion-politica-en-chile.jpg',
+  },
 ]
 
 export const publishedArticles = () => articles.filter((a) => !a.draft)
