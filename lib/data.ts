@@ -594,6 +594,19 @@ export const articles: Article[] = [
     tags: ['lascondes', 'aguapotable', 'ríomapocho', 'aguasandinas', 'santiago'],
     image: '/images/articles/las-condes-racionamiento-de-agua-posibilidad-real-mapocho.jpg',
   },
+  {
+    id: '52',
+    slug: 'denuncia-por-desacato-contra-el-ministro-rabat-rebaja-de-condena',
+    title: 'Denuncian por desacato al ministro de Justicia Rabat por la demora en resolver una rebaja de condena',
+    excerpt: 'El ministro de Justicia, Fernando Rabat, fue denunciado por desacato por no resolver dentro de plazo una rebaja de condena ordenada por la Corte. Qué se le imputa, quién presentó la denuncia y en qué estado está el caso.',
+    category: 'politica',
+    type: 'noticia',
+    author: 'Redacción Santiago Post',
+    date: '2026-12-16',
+    readTime: '5 min',
+    tags: ['fernandorabat', 'ministeriodejusticia', 'desacato', 'rebajadecondena', 'poderjudicial'],
+    image: '/images/articles/denuncia-por-desacato-contra-el-ministro-rabat-rebaja-de-condena.jpg',
+  },
 ]
 
 export const publishedArticles = () => articles.filter((a) => !a.draft)
