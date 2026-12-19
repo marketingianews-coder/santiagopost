@@ -620,6 +620,19 @@ export const articles: Article[] = [
     tags: [],
     image: '/images/articles/como-interpretar-las-encuestas-de-aprobacion-politica-en-chile.jpg',
   },
+  {
+    id: '54',
+    slug: 'descentralizacion-y-gobiernos-regionales-que-esta-en-juego-para-las-regiones',
+    title: 'Descentralización y gobiernos regionales: qué está en juego para las regiones',
+    excerpt: 'Qué es la descentralización en Chile, qué hacen los gobiernos regionales y qué está en juego para las regiones. Guía para entender el debate.',
+    category: 'regiones',
+    type: 'analisis',
+    author: 'Redacción Santiago Post',
+    date: '2026-12-13',
+    readTime: '4 min',
+    tags: [],
+    image: '/images/articles/descentralizacion-y-gobiernos-regionales-que-esta-en-juego-para-las-regiones.jpg',
+  },
 ]
 
 export const publishedArticles = () => articles.filter((a) => !a.draft)
