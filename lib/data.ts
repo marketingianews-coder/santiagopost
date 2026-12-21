@@ -633,6 +633,19 @@ export const articles: Article[] = [
     tags: [],
     image: '/images/articles/descentralizacion-y-gobiernos-regionales-que-esta-en-juego-para-las-regiones.jpg',
   },
+  {
+    id: '55',
+    slug: 'ife-cesantes-hacienda-busca-revertirlo-en-el-senado',
+    title: 'IFE para cesantes: Hacienda busca revertir en el Senado el bono aprobado por la Cámara',
+    excerpt: 'La Cámara incorporó dos IFE para desempleados en el reajuste del sector público. Hacienda anunció que buscará revertirlos en el Senado y presentó reserva de constitucionalidad. El estado del trámite, posición por posición.',
+    category: 'politica',
+    type: 'noticia',
+    author: 'Redacción Santiago Post',
+    date: '2026-12-16',
+    readTime: '5 min',
+    tags: ['ife', 'cesantes', 'reajustesectorpúblico', 'senado', 'hacienda'],
+    image: '/images/articles/ife-cesantes-hacienda-busca-revertirlo-en-el-senado.jpg',
+  },
 ]
 
 export const publishedArticles = () => articles.filter((a) => !a.draft)
