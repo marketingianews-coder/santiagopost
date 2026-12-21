@@ -646,6 +646,19 @@ export const articles: Article[] = [
     tags: ['ife', 'cesantes', 'reajustesectorpúblico', 'senado', 'hacienda'],
     image: '/images/articles/ife-cesantes-hacienda-busca-revertirlo-en-el-senado.jpg',
   },
+  {
+    id: '56',
+    slug: 'inflacion-en-chile-que-esperar-del-ipc-y-como-afecta-a-los-hogares',
+    title: 'Inflación en Chile: qué esperar del IPC y cómo afecta a los hogares',
+    excerpt: 'Qué es la inflación en Chile, cómo se mide con el IPC y de qué manera golpea el bolsillo de los hogares. Claves para entender su efecto real.',
+    category: 'economia',
+    type: 'analisis',
+    author: 'Redacción Santiago Post',
+    date: '2026-12-13',
+    readTime: '4 min',
+    tags: [],
+    image: '/images/articles/inflacion-en-chile-que-esperar-del-ipc-y-como-afecta-a-los-hogares.jpg',
+  },
 ]
 
 export const publishedArticles = () => articles.filter((a) => !a.draft)
