@@ -1,3 +1,21 @@
+// Registro de artículos publicados (metadata). El panel inserta/edita aquí al publicar.
+// El cuerpo de cada artículo vive en articulos/{id}.md.
+export type Article = {
+  id: string
+  slug: string
+  title: string
+  excerpt: string
+  category: string // slug de categorias.ts
+  type: 'noticia' | 'analisis' | 'reportaje' | 'entrevista' | 'opinion'
+  author: string
+  date: string // YYYY-MM-DD
+  readTime: string
+  image?: string
+  tags?: string[]
+  draft?: boolean
+}
+
+export const articles: Article[] = [
   {
     id: '67',
     slug: 'chile-recesion-2026-banco-central-pib',
@@ -34,24 +52,8 @@
     readTime: '4 min',
     tags: ['rio mapocho', 'fiscalizacion ambiental', 'sma', 'mineria', 'regulacion'],
     image: '/images/articles/crisis-mapocho-debate-controles-ambientales.jpg',
-  },// Registro de artículos publicados (metadata). El panel inserta/edita aquí al publicar.
-// El cuerpo de cada artículo vive en articulos/{id}.md.
-export type Article = {
-  id: string
-  slug: string
-  title: string
-  excerpt: string
-  category: string // slug de categorias.ts
-  type: 'noticia' | 'analisis' | 'reportaje' | 'entrevista' | 'opinion'
-  author: string
-  date: string // YYYY-MM-DD
-  readTime: string
-  image?: string
-  tags?: string[]
-  draft?: boolean
-}
+  },
 
-export const articles: Article[] = [
   {
     id: '36', image: '/images/articles/36.jpg',
     slug: 'desempleo-en-chile-radiografia-del-mercado-laboral',
