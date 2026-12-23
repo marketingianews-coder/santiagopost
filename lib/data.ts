@@ -685,6 +685,19 @@ export const articles: Article[] = [
     tags: [],
     image: '/images/articles/clima-de-negocios-en-chile-que-frena-y-que-impulsa-la-inversion-privada.jpg',
   },
+  {
+    id: '59',
+    slug: 'como-cobrar-el-seguro-de-cesantia-guia-afc-fondo-solidario',
+    title: 'Seguro de cesantía: cómo cobrarlo paso a paso, de la cuenta individual al Fondo Solidario',
+    excerpt: 'Guía de servicio para cobrar el seguro de cesantía en Chile: requisitos, pasos en la AFC, diferencias entre la cuenta individual y el Fondo Solidario y cómo se calculan los pagos.',
+    category: 'trabajo-y-pensiones',
+    type: 'noticia',
+    author: 'Redacción Santiago Post',
+    date: '2026-12-16',
+    readTime: '6 min',
+    tags: ['segurodecesantía', 'afc', 'fondosolidario', 'finiquito', 'desempleo'],
+    image: '/images/articles/como-cobrar-el-seguro-de-cesantia-guia-afc-fondo-solidario.jpg',
+  },
 ]
 
 export const publishedArticles = () => articles.filter((a) => !a.draft)
