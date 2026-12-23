@@ -672,6 +672,19 @@ export const articles: Article[] = [
     tags: ['segurodecesantía', 'afc', 'fondosolidario', 'finiquito', 'desempleo'],
     image: '/images/articles/como-cobrar-el-seguro-de-cesantia-guia-afc-fondo-solidario.jpg',
   },
+  {
+    id: '58',
+    slug: 'clima-de-negocios-en-chile-que-frena-y-que-impulsa-la-inversion-privada',
+    title: 'Clima de negocios en Chile: qué frena y qué impulsa la inversión privada',
+    excerpt: 'Qué factores frenan e impulsan la inversión privada en Chile: certeza regulatoria, permisos, tasas y confianza. Claves del clima de negocios actual.',
+    category: 'negocios-y-empresas',
+    type: 'analisis',
+    author: 'Redacción Santiago Post',
+    date: '2026-12-13',
+    readTime: '4 min',
+    tags: [],
+    image: '/images/articles/clima-de-negocios-en-chile-que-frena-y-que-impulsa-la-inversion-privada.jpg',
+  },
 ]
 
 export const publishedArticles = () => articles.filter((a) => !a.draft)
