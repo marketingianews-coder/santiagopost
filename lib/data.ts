@@ -711,6 +711,19 @@ export const articles: Article[] = [
     tags: [],
     image: '/images/articles/transformacion-digital-del-estado-como-avanza-la-modernizacion-en-chile.jpg',
   },
+  {
+    id: '61',
+    slug: 'retiro-de-fondos-de-pensiones-los-argumentos-a-favor-y-en-contra-del-debate',
+    title: 'Retiro de fondos de pensiones: los argumentos a favor y en contra del debate',
+    excerpt: 'Retiro de fondos de pensiones: analizamos los argumentos a favor y en contra de un debate que sigue dividiendo a economistas, trabajadores y legisladores en Chi',
+    category: 'trabajo-y-pensiones',
+    type: 'analisis',
+    author: 'Redacción Santiago Post',
+    date: '2026-12-13',
+    readTime: '5 min',
+    tags: [],
+    image: '/images/articles/retiro-de-fondos-de-pensiones-los-argumentos-a-favor-y-en-contra-del-debate.jpg',
+  },
 ]
 
 export const publishedArticles = () => articles.filter((a) => !a.draft)
