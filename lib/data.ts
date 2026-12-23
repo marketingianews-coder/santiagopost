@@ -724,6 +724,19 @@ export const articles: Article[] = [
     tags: [],
     image: '/images/articles/retiro-de-fondos-de-pensiones-los-argumentos-a-favor-y-en-contra-del-debate.jpg',
   },
+  {
+    id: '62',
+    slug: 'uf-utm-e-ipc-la-guia-para-entender-los-indicadores-que-mueven-tu-bolsillo',
+    title: 'UF, UTM e IPC: la guía para entender los indicadores que mueven tu bolsillo',
+    excerpt: 'Qué son la UF, la UTM y el IPC en Chile, en qué se diferencian y cómo afectan tus créditos, arriendos, multas e impuestos. Guía simple y práctica.',
+    category: 'finanzas',
+    type: 'guia',
+    author: 'Redacción Santiago Post',
+    date: '2026-12-13',
+    readTime: '4 min',
+    tags: [],
+    image: '/images/articles/uf-utm-e-ipc-la-guia-para-entender-los-indicadores-que-mueven-tu-bolsillo.jpg',
+  },
 ]
 
 export const publishedArticles = () => articles.filter((a) => !a.draft)
