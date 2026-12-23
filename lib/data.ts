@@ -698,6 +698,19 @@ export const articles: Article[] = [
     tags: ['segurodecesantía', 'afc', 'fondosolidario', 'finiquito', 'desempleo'],
     image: '/images/articles/como-cobrar-el-seguro-de-cesantia-guia-afc-fondo-solidario.jpg',
   },
+  {
+    id: '60',
+    slug: 'transformacion-digital-del-estado-como-avanza-la-modernizacion-en-chile',
+    title: 'Transformación digital del Estado: cómo avanza la modernización en Chile',
+    excerpt: 'Cómo avanza el gobierno digital en Chile, qué trámites se han modernizado y qué desafíos de brecha y seguridad quedan pendientes. Análisis claro.',
+    category: 'tecnologia',
+    type: 'analisis',
+    author: 'Redacción Santiago Post',
+    date: '2026-12-13',
+    readTime: '4 min',
+    tags: [],
+    image: '/images/articles/transformacion-digital-del-estado-como-avanza-la-modernizacion-en-chile.jpg',
+  },
 ]
 
 export const publishedArticles = () => articles.filter((a) => !a.draft)
