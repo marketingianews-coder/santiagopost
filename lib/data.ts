@@ -750,7 +750,43 @@ export const articles: Article[] = [
     tags: [],
     image: '/images/articles/mejores-sitios-web-de-noticias-y-tips-de-emprendimiento.jpg',
   },
-]
+  {
+    id: '64',
+    slug: 'crisis-del-mapocho-derrame-los-bronces-contaminacion',
+    title: 'Crisis del Mapocho: qué provocó el derrame de Los Bronces y cómo escaló la contaminación',
+    excerpt: 'Una falla eléctrica en la mina Los Bronces vertió miles de metros cúbicos de solución minera ácida al Mapocho el 25 de noviembre. Qué se derramó, cómo se multiplicaron las descargas y por qué derivó en la peor crisis del río en la historia de la Región Metropolitana.',
+    category: 'energia-y-mineria',
+    type: 'analisis',
+    author: 'Redacción Santiago Post',
+    date: '2026-12-23',
+    readTime: '4 min',
+    tags: ['rio mapocho', 'los bronces', 'anglo american', 'contaminacion', 'manganeso'],
+    image: '/images/articles/crisis-del-mapocho-derrame-los-bronces-contaminacion.jpg',
+  },  {
+    id: '65',
+    slug: 'costo-economico-crisis-mapocho-agricultura-mineria',
+    title: 'El costo económico de la crisis del Mapocho: hasta US$350 millones en riesgo agrícola',
+    excerpt: 'La contaminación del Mapocho golpea en dos frentes: el agro, con pérdidas estimadas entre US$80 y US$350 millones y hasta 35.000 hectáreas sin riego, y la minería, con la paralización de Los Bronces restando décimas al PIB. El mapa del daño económico.',
+    category: 'economia',
+    type: 'analisis',
+    author: 'Redacción Santiago Post',
+    date: '2026-12-23',
+    readTime: '4 min',
+    tags: ['rio mapocho', 'agricultura', 'economia', 'los bronces', 'riego'],
+    image: '/images/articles/costo-economico-crisis-mapocho-agricultura-mineria.jpg',
+  },  {
+    id: '66',
+    slug: 'agua-santiago-aguas-andinas-plantas-racionamiento-mapocho',
+    title: 'Agua en Santiago: Aguas Andinas mantiene 6 de 8 plantas fuera de servicio por el Mapocho',
+    excerpt: 'La sanitaria suspendió la captación del Mapocho hace cuatro semanas y opera con seis de ocho plantas detenidas en el sector oriente. Descarta cortes inminentes y cubre el 60% de la demanda con agua del Maipo, pero el riesgo de racionamiento sigue sobre la mesa.',
+    category: 'regiones',
+    type: 'noticia',
+    author: 'Redacción Santiago Post',
+    date: '2026-12-23',
+    readTime: '4 min',
+    tags: ['agua potable', 'aguas andinas', 'santiago', 'rio mapocho', 'racionamiento'],
+    image: '/images/articles/agua-santiago-aguas-andinas-plantas-racionamiento-mapocho.jpg',
+  },]
 
 export const publishedArticles = () => articles.filter((a) => !a.draft)
 export const articleBySlug = (slug: string) => articles.find((a) => a.slug === slug)
