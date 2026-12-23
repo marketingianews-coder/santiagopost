@@ -737,6 +737,19 @@ export const articles: Article[] = [
     tags: [],
     image: '/images/articles/uf-utm-e-ipc-la-guia-para-entender-los-indicadores-que-mueven-tu-bolsillo.jpg',
   },
+  {
+    id: '63',
+    slug: 'mejores-sitios-web-de-noticias-y-tips-de-emprendimiento',
+    title: 'Mejores sitios web de noticias y tips de emprendimiento',
+    excerpt: '',
+    category: 'negocios-y-empresas',
+    type: 'analisis',
+    author: 'Redacción Santiago Post',
+    date: '2026-12-02',
+    readTime: '2 min',
+    tags: [],
+    image: '/images/articles/mejores-sitios-web-de-noticias-y-tips-de-emprendimiento.jpg',
+  },
 ]
 
 export const publishedArticles = () => articles.filter((a) => !a.draft)
