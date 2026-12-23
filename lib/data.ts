@@ -1,4 +1,40 @@
-// Registro de artículos publicados (metadata). El panel inserta/edita aquí al publicar.
+  {
+    id: '67',
+    slug: 'chile-recesion-2026-banco-central-pib',
+    title: 'Chile cerraría 2026 en recesión: el Banco Central proyecta una caída del PIB de 0,5%',
+    excerpt: 'El Informe de Política Monetaria de diciembre corrigió a la baja las cifras: de un crecimiento esperado a comienzos de año a una contracción del PIB de 0,5%, con inversión en retroceso, inflación en 5% y un desempleo cercano al 10%. Qué hay detrás del giro.',
+    category: 'economia',
+    type: 'analisis',
+    author: 'Redacción Santiago Post',
+    date: '2026-12-23',
+    readTime: '4 min',
+    tags: ['recesion', 'banco central', 'pib', 'economia', 'chile'],
+    image: '/images/articles/chile-recesion-2026-banco-central-pib.jpg',
+  },  {
+    id: '68',
+    slug: 'banco-central-sube-tpm-475-inflacion-2026',
+    title: 'El Banco Central sube la tasa a 4,75%: por qué endurece la política monetaria en plena recesión',
+    excerpt: 'El Consejo del Banco Central subió la Tasa de Política Monetaria en 25 puntos base, a 4,75%, con una inflación proyectada en 5%. Qué es la TPM, cómo afecta tu crédito y por qué el instituto emisor sube la tasa aunque la economía se contraiga.',
+    category: 'finanzas',
+    type: 'analisis',
+    author: 'Redacción Santiago Post',
+    date: '2026-12-23',
+    readTime: '4 min',
+    tags: ['tpm', 'banco central', 'inflacion', 'tasa de interes', 'politica monetaria'],
+    image: '/images/articles/banco-central-sube-tpm-475-inflacion-2026.jpg',
+  },  {
+    id: '69',
+    slug: 'crisis-mapocho-debate-controles-ambientales',
+    title: 'Crisis del Mapocho: el debate por los controles ambientales que dejó abierto la emergencia',
+    excerpt: 'Más allá de las sanciones a la empresa, la contaminación del Mapocho instaló una pregunta política de fondo: ¿fallaron los controles ambientales que debían evitar que una faena minera vertiera metales a un río del que depende Santiago?',
+    category: 'politica',
+    type: 'analisis',
+    author: 'Redacción Santiago Post',
+    date: '2026-12-23',
+    readTime: '4 min',
+    tags: ['rio mapocho', 'fiscalizacion ambiental', 'sma', 'mineria', 'regulacion'],
+    image: '/images/articles/crisis-mapocho-debate-controles-ambientales.jpg',
+  },// Registro de artículos publicados (metadata). El panel inserta/edita aquí al publicar.
 // El cuerpo de cada artículo vive en articulos/{id}.md.
 export type Article = {
   id: string
